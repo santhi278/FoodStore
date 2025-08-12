@@ -1,126 +1,89 @@
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  margin: 0;
-  background-color: #f9f9f9;
-  color: #333;
-}
-
 .app-container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 1rem;
+  background-color: #fff8f0;
+  min-height: 100vh;
 }
 
 .header {
   display: flex;
-  justify-content: flex-end;
-  margin-bottom: 20px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
 }
+
+.title {
+  font-size: 2rem;
+  color: #e01212;
+ }
 
 .cart-button {
-  background-color: #007bff;
-  color: white;
+  background-color: #e22209f5;
   border: none;
-  padding: 10px 16px;
-  font-size: 16px;
-  cursor: pointer;
+  color: white;
+  padding: 0.6rem 1.2rem;
   border-radius: 5px;
-}
-
-.cart-button:hover {
-  background-color: #0056b3;
+  cursor: pointer;
+  font-weight: bold;
 }
 
 .recipe-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
 }
 
 .recipe-card {
-  background-color: #fff;
-  padding: 15px;
-  width: 250px;
-  border-radius: 8px;
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
-  transition: transform 0.2s ease;
-}
-
-.recipe-card:hover {
-  transform: translateY(-4px);
+  text-align: center;
 }
 
 .recipe-img {
   width: 100%;
   height: 180px;
   object-fit: cover;
-  border-radius: 5px;
-  margin-bottom: 10px;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+}
+
+.btn {
+  background-color: #2ecc71;
+  border: none;
+  padding: 0.5rem 1rem;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.remove-btn {
+  background-color: #c71b08;
+}
+
+.close-btn {
+  background-color: #3498db;
+  margin-top: 1rem;
 }
 
 .cart-view {
   max-width: 600px;
   margin: auto;
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 8px;
-}
-
-.cart-item {
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 15px;
-  margin-bottom: 15px;
   text-align: center;
 }
 
 .cart-img {
-  width: 150px;
-  height: 150px;
+  width: 100px;
+  height: 100px;
   object-fit: cover;
-  border-radius: 5px;
-  margin: 10px 0;
+  border-radius: 8px;
 }
 
-.btn {
-  background-color: #28a745;
-  color: white;
-  padding: 8px 12px;
-  border: none;
-  border-radius: 5px;
-  margin-top: 10px;
-  cursor: pointer;
-  font-size: 14px;
-}
-
-.btn:hover {
-  background-color: #218838;
-}
-
-.remove-btn {
-  background-color: #dc3545;
-}
-
-.remove-btn:hover {
-  background-color: #c82333;
-}
-
-.close-btn {
-  background-color: #6c757d;
-  margin-top: 20px;
-}
-
-.close-btn:hover {
-  background-color: #5a6268;
-}
-
-.info-text {
+.info-text, .error-text {
   text-align: center;
-  font-style: italic;
-  color: gray;
+  font-size: 1.2rem;
+  color: #7f8c8d;
 }
 
-.error-text {
-  text-align: center;
-  color: red;
-}

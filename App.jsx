@@ -48,12 +48,18 @@ function App() {
 
   return (
     <div className="app-container">
+    
+   
+      
       <ToastContainer autoClose={2000} />
 
       <div className="header">
+         <h1 className="title">🍽 Food Store</h1>
+
         <button className="cart-button" onClick={() => setShow(!show)}>
-          <FaShoppingCart /> Cart ({cart.length})
+           🛒 Cart Items:  Cart ({cart.length})
         </button>
+         
       </div>
 
       {loading ? (
